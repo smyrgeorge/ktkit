@@ -20,7 +20,7 @@ koin = "4.2.2"
 # https://github.com/smyrgeorge/sqlx4k
 sqlx4k = "1.19.0"
 # https://github.com/orchestr7/ktoml
-ktoml = "0.7.1"
+ktoml = "0.8.0"
 # https://github.com/google/ksp
 ksp = "2.3.16"
 # https://github.com/arrow-kt/arrow
